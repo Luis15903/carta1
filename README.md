@@ -178,16 +178,16 @@ button{
 <circle cx="135" cy="102" r="8" fill="#ffb3c6"/>
 </svg>
 
-<h1>🎂 ¿Puedo verte en tu cumpleaños?</h1>
+<h1>  ¿Puedo verte en tu cumpleaños?</h1>
 
 <p class="sub">
-Puede ser un día antes, el mismo día o un día después... 💖
+Puede ser un día antes, el mismo día o un día después... 
 </p>
 
 <div class="buttons">
 
 <button id="yesBtn" onclick="respuesta(true)">
-Sí ❤️
+Sí 
 </button>
 
 <button id="noBtn" onclick="respuesta(false)">
@@ -197,11 +197,11 @@ No 😔
 </div>
 
 <div id="result">
-🥹 ¡Qué felicidad! Entonces nos vemos ese día. ❤️
+  ¡Qué felicidad! Entonces nos vemos ese día. 
 </div>
 
 <div id="finalMsg">
-😌 Sabía que en el fondo sí querías.
+  Sabía que en el fondo sí querías.
 </div>
 
 </div>
